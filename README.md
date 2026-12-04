@@ -4,7 +4,8 @@ Data analyst in Sydney. I work on business intelligence and data automation.
 
 For the past eight years I've worked with data in education, humanitarian programmes, manufacturing and marketing. Most of my work sits between messy source systems and the people who need a straight answer. I get the data out reliably, model it in Power BI, and automate the manual steps around it. I've built more than 100 dashboards along the way, and I care about definitions that still hold up when someone in a leadership meeting asks "where does this number come from?"
 
-**Tools I use most:** Power BI (DAX, Power Query), SQL Server, Python (pandas), Power Automate, SharePoint and Power Apps, Excel.
+**Languages:** DAX, Power Query M, SQL (T-SQL), Python (pandas).
+**Tools I use most:** Power BI, SQL Server, Power Automate, SharePoint, Power Apps and Excel.
 **Also:** Tableau, R, ArcGIS, Mapbox, KoboToolbox, ActivityInfo and CommCare.
 
 ## Projects
