@@ -22,7 +22,7 @@ Follows a student from application to graduation. It separates students who neve
 A yearly comparison of one provider against an anonymous peer group: outcome rates, grade distributions, staffing ratios and a league table, built so no peer can be identified.
 
 **[LMS data pipeline: Moodle to SQL Server to Power BI](https://github.com/Zekalt/moodle-data-integration-automation)**
-Power BI was calling the LMS API on every refresh and kept getting blocked. I moved extraction to a scheduled Power Automate flow that loads SQL Server through stored procedures. A full load went from 4 h 26 min to about 12 minutes.
+Power BI was calling the LMS API on every refresh and kept getting blocked. I moved extraction to a scheduled Power Automate flow that loads SQL Server through stored procedures. The full load now runs in under 10 minutes.
 
 **[Copilot dashboard assistant](https://github.com/Zekalt/copilot-dashboard-assistant)**
 A free Microsoft 365 Copilot Chat agent that explains the dashboards to staff: what a number means, how it is calculated and where to find it. It answers only from a data dictionary and says so when something is not documented.
