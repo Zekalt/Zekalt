@@ -33,7 +33,8 @@ A free Microsoft 365 Copilot Chat agent that explains the dashboards to staff: w
 - **iMMAP, Ukraine** (2023 to 2025): information management for third-party monitoring and mine action. Power BI dashboards and data collection systems for six implementing partners. I led a team of three analysts and trained seven colleagues.
 - **GOAL, Türkiye** (2021 to 2022): MEAL reporting, Power BI quality checks, CommCare, and monthly, quarterly and semi-annual donor reports
 - **ASAM, Türkiye** (2017 to 2020): M&E Officer, then Community Centre Deputy Manager
-- Before that: marketing data analysis in India, and production reporting in textile manufacturing
+- **Swiss Pac, India** (Mar 2016 to Sep 2016): marketing data analyst, digital campaign and customer behaviour reporting
+- **Altunoz Textile, Türkiye** (Aug 2015 to Mar 2016 and Sep 2016 to Apr 2017): production data analyst, Excel dashboards and production KPI tracking
 - Degree in Industrial Engineering, Balıkesir University
 
 ## Contact
