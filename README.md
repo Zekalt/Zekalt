@@ -1,6 +1,6 @@
 # Hi, I'm Zeki
 
-Data analyst in Sydney. I work on business intelligence and data automation.
+Data analyst in Sydney, specialising in Power BI, Power Apps and Power Automate. I build the reports, the apps and the automated flows that keep the data moving.
 
 For the past eight years I've worked with data in education, humanitarian programmes, manufacturing and marketing. Most of my work sits between messy source systems and the people who need a straight answer. I get the data out reliably, model it in Power BI, and automate the manual steps around it. I've built more than 100 dashboards along the way, and I care about definitions that still hold up when someone in a leadership meeting asks "where does this number come from?"
 
